@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+.env
+*.xlsx
+Milestone1_Cleaned_Feedback.csv
+Milestone2_Sentiment_Results.csv
+Milestone3_Keyword_Insights.csv
